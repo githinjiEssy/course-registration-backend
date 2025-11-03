@@ -1,0 +1,25 @@
+  // Sample course and lecturer data
+  // const courseOptions = [
+  //   { code: "APT301", title: "Web Application Development" },
+  //   { code: "APT302", title: "Database Systems" },
+  //   { code: "APT303", title: "Artificial Intelligence" },
+  //   { code: "APT304", title: "Mobile Application Development" },
+  //   { code: "APT305", title: "Computer Networks" },
+  //   { code: "APT306", title: "Operating Systems" },
+  // ];
+
+  // const lecturerOptions = [
+  //   { name: "Dr. Kamau", img: "https://randomuser.me/api/portraits/men/32.jpg" },
+  //   { name: "Dr. Mutua", img: "https://randomuser.me/api/portraits/men/56.jpg" },
+  //   { name: "Dr. Wanjiru", img: "https://randomuser.me/api/portraits/women/40.jpg" },
+  //   { name: "Prof. Ouma", img: "https://randomuser.me/api/portraits/men/70.jpg" },
+  // ];
+
+  // // State for 5 course selections
+  // const [registrations, setRegistrations] = useState([
+  //   { course: "", lecturer: "" },
+  //   { course: "", lecturer: "" },
+  //   { course: "", lecturer: "" },
+  //   { course: "", lecturer: "" },
+  //   { course: "", lecturer: "" },
+  // ]);
